@@ -1,0 +1,448 @@
+{
+  "skuters": [
+    {
+      "id": "1",
+      "type": 1,
+      "battery": 85,
+      "isBlock": false,
+      "isActive": false,
+      "userId": "u002",
+      "coordinates": [55.7558, 37.6173],
+      "technicalSpecs": {
+        "maxSpeed": 25,
+        "range": 45,
+        "motorPower": 350,
+        "weight": 18.5,
+        "wheelSize": 10,
+        "loadLimit": 120,
+        "batteryCapacity": 15000,
+        "chargingTime": 6
+      }
+    },
+    {
+      "id": "2",
+      "type": 2,
+      "battery": 92,
+      "isBlock": false,
+      "isActive": true,
+      "userId": null,
+      "coordinates": [51.5074, 0.1278],
+      "technicalSpecs": {
+        "maxSpeed": 30,
+        "range": 50,
+        "motorPower": 500,
+        "weight": 22,
+        "wheelSize": 11,
+        "loadLimit": 130,
+        "batteryCapacity": 18000,
+        "chargingTime": 7
+      }
+    },
+    {
+      "id": "3",
+      "type": 1,
+      "battery": 78,
+      "isBlock": false,
+      "isActive": false,
+      "userId": "u004",
+      "coordinates": [52.2168, 37.8806],
+      "technicalSpecs": {
+        "maxSpeed": 23,
+        "range": 40,
+        "motorPower": 300,
+        "weight": 17.5,
+        "wheelSize": 9.5,
+        "loadLimit": 110,
+        "batteryCapacity": 14000,
+        "chargingTime": 5.5
+      }
+    },
+    {
+      "id": "4",
+      "type": 2,
+      "battery": 95,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.32, 37.9],
+      "technicalSpecs": {
+        "maxSpeed": 28,
+        "range": 48,
+        "motorPower": 450,
+        "weight": 21,
+        "wheelSize": 10.5,
+        "loadLimit": 125,
+        "batteryCapacity": 17000,
+        "chargingTime": 6.5
+      }
+    },
+    {
+      "id": "5",
+      "type": 1,
+      "battery": 88,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [54.52, 37.55],
+      "technicalSpecs": {
+        "maxSpeed": 24,
+        "range": 42,
+        "motorPower": 320,
+        "weight": 18,
+        "wheelSize": 10,
+        "loadLimit": 115,
+        "batteryCapacity": 15500,
+        "chargingTime": 6
+      }
+    },
+    {
+      "id": "6",
+      "type": 2,
+      "battery": 90,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.89, 37.49],
+      "technicalSpecs": {
+        "maxSpeed": 29,
+        "range": 47,
+        "motorPower": 480,
+        "weight": 21.5,
+        "wheelSize": 11,
+        "loadLimit": 130,
+        "batteryCapacity": 17500,
+        "chargingTime": 7
+      }
+    },
+    {
+      "id": "7",
+      "type": 1,
+      "battery": 82,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [54.1526, 37.648],
+      "technicalSpecs": {
+        "maxSpeed": 22,
+        "range": 38,
+        "motorPower": 280,
+        "weight": 17,
+        "wheelSize": 9.5,
+        "loadLimit": 110,
+        "batteryCapacity": 13500,
+        "chargingTime": 5
+      }
+    },
+    {
+      "id": "8",
+      "type": 2,
+      "battery": 88,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.38, 37.77],
+      "technicalSpecs": {
+        "maxSpeed": 27,
+        "range": 46,
+        "motorPower": 420,
+        "weight": 20.5,
+        "wheelSize": 10,
+        "loadLimit": 120,
+        "batteryCapacity": 16500,
+        "chargingTime": 6.5
+      }
+    },
+    {
+      "id": "9",
+      "type": 1,
+      "battery": 86,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [54.4, 37.8],
+      "technicalSpecs": {
+        "maxSpeed": 25,
+        "range": 44,
+        "motorPower": 340,
+        "weight": 18.2,
+        "wheelSize": 10,
+        "loadLimit": 120,
+        "batteryCapacity": 15800,
+        "chargingTime": 6
+      }
+    },
+    {
+      "id": "10",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    },
+    {
+      "id": "11",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    },
+    {
+      "id": "12",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    },
+    {
+      "id": "13",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    },
+    {
+      "id": "14",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    },
+    {
+      "id": "15",
+      "type": 2,
+      "battery": 91,
+      "isBlock": false,
+      "isActive": false,
+      "userId": null,
+      "coordinates": [53.95, 37.78],
+      "technicalSpecs": {
+        "maxSpeed": 31,
+        "range": 52,
+        "motorPower": 520,
+        "weight": 22.5,
+        "wheelSize": 11.5,
+        "loadLimit": 135,
+        "batteryCapacity": 19000,
+        "chargingTime": 7.5
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "u002",
+      "email": "ivan.petrov@example.com",
+      "fullName": "Иван Петров",
+      "phone": "+79002220002",
+      "role": "client",
+      "status": "active",
+      "createdAt": "2024-05-10T14:20:00Z",
+      "lastActivityAt": "2026-11-28T18:45:00Z",
+      "avatarUrl": "https://i.pravatar.cc/150?u=u002",
+      "balanceRub": 1200,
+      "bonusPoints": 85,
+      "registrationCity": "Москва",
+      "documents": [
+        {
+          "type": "passport",
+          "number": "45 10 №765432",
+          "expiresAt": "2033-03-15T00:00:00Z",
+          "verified": true
+        }
+      ],
+      "paymentMethods": [
+        {
+          "id": "pm003",
+          "brand": "visa",
+          "last4": "1122",
+          "isDefault": true
+        }
+      ],
+      "stats": {
+        "totalRides": 37,
+        "totalDistanceKm": 142.3,
+        "totalSpentRub": 5890,
+        "avgRatingGiven": 4.8,
+        "favoriteScooterType": 1
+      },
+      "recentRides": [
+        {
+          "id": "r0032",
+          "scooterId": "888",
+          "status": "completed",
+          "startedAt": "2026-11-27T10:15:00Z",
+          "finishedAt": "2026-11-27T10:40:00Z",
+          "distanceKm": 3.5,
+          "costRub": 160,
+          "ratingGiven": 5
+        },
+        {
+          "id": "r0031",
+          "scooterId": "123",
+          "status": "completed",
+          "startedAt": "2026-11-26T17:30:00Z",
+          "finishedAt": "2026-11-26T18:05:00Z",
+          "distanceKm": 4.1,
+          "costRub": 190,
+          "ratingGiven": 4
+        }
+      ],
+      "settings": {
+        "notificationsEnabled": true,
+        "emailNewsletter": true,
+        "pushOnPromo": false
+      },
+      "notes": "Регулярный пользователь, предпочитает лёгкие самокаты. Проблем не было."
+    },
+    {
+      "id": "u003",
+      "email": "maria.kozlova@example.com",
+      "fullName": "Мария Козлова",
+      "phone": "+79003330003",
+      "role": "tech",
+      "status": "active",
+      "createdAt": "2025-01-22T09:05:00Z",
+      "lastActivityAt": "2026-11-29T09:10:00Z",
+      "avatarUrl": "https://i.pravatar.cc/150?u=u003",
+      "balanceRub": 0,
+      "bonusPoints": 0,
+      "registrationCity": "Санкт-Петербург",
+      "documents": [
+        {
+          "type": "drivingLicense",
+          "number": "78XX 987654",
+          "expiresAt": "2029-11-30T00:00:00Z",
+          "verified": true
+        }
+      ],
+      "paymentMethods": [],
+      "stats": {
+        "totalRides": 12,
+        "totalDistanceKm": 45.7,
+        "totalSpentRub": 1850,
+        "avgRatingGiven": 5,
+        "favoriteScooterType": 2
+      },
+      "recentRides": [
+        {
+          "id": "r0033",
+          "scooterId": "999",
+          "status": "completed",
+          "startedAt": "2026-11-28T08:00:00Z",
+          "finishedAt": "2026-11-28T08:25:00Z",
+          "distanceKm": 2.8,
+          "costRub": 130,
+          "ratingGiven": 5
+        }
+      ],
+      "settings": {
+        "notificationsEnabled": false,
+        "emailNewsletter": false,
+        "pushOnPromo": false
+      },
+      "notes": "Техсотрудник, использует самокаты для выездов на сервис. Оплата по корпоративному счёту."
+    },
+    {
+      "id": "u004",
+      "email": "dmitry.volkov@example.com",
+      "fullName": "Дмитрий Волков",
+      "phone": "+79004440004",
+      "role": "admin",
+      "status": "blocked",
+      "createdAt": "2023-11-05T11:40:00Z",
+      "lastActivityAt": "2026-10-10T15:20:00Z",
+      "avatarUrl": "https://i.pravatar.cc/150?u=u004",
+      "balanceRub": 350,
+      "bonusPoints": 150,
+      "registrationCity": "Екатеринбург",
+      "documents": [],
+      "paymentMethods": [
+        {
+          "id": "pm004",
+          "brand": "mir",
+          "last4": "5566",
+          "isDefault": true
+        },
+        {
+          "id": "pm005",
+          "brand": "mastercard",
+          "last4": "7788",
+          "isDefault": false
+        }
+      ],
+      "stats": {
+        "totalRides": 89,
+        "totalDistanceKm": 310.2,
+        "totalSpentRub": 12400,
+        "avgRatingGiven": 4.5,
+        "favoriteScooterType": 1
+      },
+      "recentRides": [],
+      "settings": {
+        "notificationsEnabled": true,
+        "emailNewsletter": true,
+        "pushOnPromo": true
+      },
+      "notes": "Аккаунт заблокирован из‑за подозрительной активности. Ведётся проверка."
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

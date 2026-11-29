@@ -1,0 +1,22 @@
+.input {
+  border: 1px solid #525252;
+  border-radius: 3px;
+  padding: 5px 10px;
+
+  &_primary {
+    border: 1px solid #5e4dff;
+  }
+
+  &_secondary {
+    border: 1px solid #77ff4d;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:focus {
+    background-color: rgb(230, 230, 230);
+  }
+}

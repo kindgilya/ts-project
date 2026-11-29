@@ -1,0 +1,21 @@
+.btn {
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: rgba(214, 214, 214, 0.925);
+  color: #181818;
+
+  &_primary {
+    background-color: #1b4118;
+    color: #f3f3f3;
+  }
+
+  &_secondary {
+    background-color: #e7ce5d;
+    color: #313131;
+  }
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+  }
+}

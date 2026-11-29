@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "address": {
+      "city": "Gwenborough",
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    },
+    "createdAt": "2023-01-12T10:00:00Z",
+    "updatedAt": "2024-02-15T14:30:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Ervin Howell",
+    "username": "Antonette",
+    "email": "Shanna@melissa.tv",
+    "phone": "010-692-6593 x09125",
+    "website": "anastasia.net",
+    "address": {
+      "city": "Wisokyburgh",
+      "street": "Victor Plains",
+      "suite": "Suite 879",
+      "zipcode": "90566-7771",
+      "geo": {
+        "lat": "-43.9509",
+        "lng": "-34.4618"
+      }
+    },
+    "company": {
+      "name": "Deckow-Crist",
+      "catchPhrase": "Proactive didactic contingency",
+      "bs": "synergize scalable supply-chains"
+    },
+    "createdAt": "2023-03-22T12:45:00Z",
+    "updatedAt": "2024-01-10T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "name": "Clementine Bauch",
+    "username": "Samantha",
+    "email": "Nathan@yesenia.net",
+    "phone": "1-463-123-4447",
+    "website": "ramiro.info",
+    "address": {
+      "city": "McKenziehaven",
+      "street": "Douglas Extension",
+      "suite": "Suite 847",
+      "zipcode": "59590-4157",
+      "geo": {
+        "lat": "-68.6102",
+        "lng": "-47.0653"
+      }
+    },
+    "company": {
+      "name": "Romaguera-Jacobson",
+      "catchPhrase": "Face to face bifurcated interface",
+      "bs": "e-enable strategic applications"
+    },
+    "createdAt": "2022-11-05T08:20:00Z",
+    "updatedAt": "2023-12-01T16:40:00Z"
+  },
+  {
+    "id": 4,
+    "name": "Patricia Lebsack",
+    "username": "Karianne",
+    "email": "Julianne.OConner@kory.org",
+    "phone": "493-170-9623 x156",
+    "website": "kale.biz",
+    "address": {
+      "city": "South Elvis",
+      "street": "Hoeger Mall",
+      "suite": "Apt. 692",
+      "zipcode": "53919-4257",
+      "geo": {
+        "lat": "29.4572",
+        "lng": "-164.2990"
+      }
+    },
+    "company": {
+      "name": "Robel-Corkery",
+      "catchPhrase": "Multi-tiered zero tolerance productivity",
+      "bs": "transition cutting-edge web services"
+    },
+    "createdAt": "2023-06-18T15:10:00Z",
+    "updatedAt": "2024-02-28T11:05:00Z"
+  },
+  {
+    "id": 5,
+    "name": "Chelsey Dietrich",
+    "username": "Kamren",
+    "email": "Lucio_Hettinger@annie.ca",
+    "phone": "(254)954-1289",
+    "website": "demarco.info",
+    "address": {
+      "city": "Roscoeview",
+      "street": "Skiles Walks",
+      "suite": "Suite 351",
+      "zipcode": "33263",
+      "geo": {
+        "lat": "-31.8129",
+        "lng": "62.5342"
+      }
+    },
+    "company": {
+      "name": "Keebler LLC",
+      "catchPhrase": "User-centric fault-tolerant solution",
+      "bs": "revolutionize end-to-end systems"
+    },
+    "createdAt": "2023-08-30T09:00:00Z",
+    "updatedAt": "2024-03-01T12:00:00Z"
+  }
+]

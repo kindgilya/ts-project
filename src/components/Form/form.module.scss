@@ -1,0 +1,18 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+  max-width: 400px;
+  margin: 0 auto;
+
+  &_primary {
+    border: 2px solid #367259;
+  }
+
+  &_secondary {
+    border: 2px solid #424649;
+  }
+}

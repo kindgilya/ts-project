@@ -1,0 +1,13 @@
+.main-layout {
+  min-height: 100vh;
+
+  &__sider {
+    width: 250px;
+    // padding: 10px;
+    background-color: #3e435f;
+  }
+  &__content {
+    background-color: #e0e0e0;
+    padding: 20px;
+  }
+}
